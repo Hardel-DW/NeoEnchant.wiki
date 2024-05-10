@@ -6,12 +6,11 @@ Note for Fire Aspect, he is incompatible with Poison Aspect.
 |----------------------------|-----------|------------------------------------------|--------------------------------------------------------------------|--------------------------|------------------------------------------|
 | Timber                     | Unique    | #minecraft:axes                          | Cut down a tree with one strike.                                   | 15                       | None                                     |
 | Agility                    | 5         | #minecraft:enchantable/foot_armor        | Increases player speed.                                            | 1                        | None                                     |
-| Lava Walker                | 2         | #minecraft:enchantable/foot_armor        | Allows the player to walk on lava.                                 | Nether Chest Loot        | Step Assist, Sky Walk                    |
+| Lava Walker                | 4         | #minecraft:enchantable/foot_armor        | Allows the player to walk on lava.                                 | Nether Chest Loot        | Step Assist, Sky Walk                    |
 | Sky Walk                   | Unique    | #minecraft:enchantable/foot_armor        | Allows you to fly if there is a 4 blocks gap below your feet.      | 25                       | Lava Walker, Step Assist                 |
 | Step Assist                | 3         | #minecraft:enchantable/foot_armor        | Allows you to walk up blocks more easily.                          | Ancient City Chest       | Lava Walker, Sky Walk                    |
-| Accuracy Shot              | Unique    | #minecraft:enchantable/bow               | Arrows fly straight.                                               | 20                       | None                                     |
-| Area arrows                | 3         | #minecraft:enchantable/bow               | Damage in area when the arrow hits a block.                        | Random Loots, Mobs       | Explosive Arrow                          |
-| Explosive Arrows           | 3         | #minecraft:enchantable/bow               | Explodes when the arrow hits a block, and destroys blocks.         | Random Loots, Mobs       | Area Arrow                               |
+| Accuracy Shot              | Unique    | #enchantplus:enchantable/bows            | Arrows fly straight.                                               | 20                       | None                                     |
+| Explosive Arrows           | 3         | #enchantplus:enchantable/bows            | Explodes when the arrow hits a block, and destroys blocks.         | Random Loots, Mobs       | None                                     |
 | Magical Water              | Unique    | #minecraft:enchantable/trident           | Set block to waterlogged with the left click.                      | 15                       | None                                     |
 | Anti Venom                 | Unique    | #minecraft:enchantable/chest_armor       | Provides protection against negative effects.                      | Double trading villager  | None                                     |
 | Builder Arm                | 5         | #minecraft:enchantable/chest_armor       | Allows you to place and break blocks from a longer distance.       | Double trading villager  | None                                     |
@@ -51,6 +50,6 @@ The following tags are used to group items for enchanting. The tags are used in 
 | #minecraft:enchantable/mining_loot | Every Pickaxes, Axe, Shovels and Hoes |
 | #minecraft:enchantable/weapon | Every Swords, Axes and Maces |
 | minecraft:elytra         | Elytra |
-| #minecraft:enchantable/bow | Bow, Crossbow |
+| #enchantplus:enchantable/bows | Bow, Crossbow |
 | #minecraft:enchantable/trident | Trident |
 | minecraft:mace           | Mace |

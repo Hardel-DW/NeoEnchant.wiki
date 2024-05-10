@@ -7,6 +7,7 @@ Before continuing the following enchantments do not use the ".json" system, so y
 - Accuracy Shot
 - Anti Venom
 - Fear
+- AutoSmelt, It's a bit special because it modifies the "Loot Tables" in the minecraft folder.
 
 ## How to do ?
 It's easy, 

@@ -1,5 +1,12 @@
 # Modifying the effects of an enchantment
 If you're here, is it because you want to modify an enchantment so that it's max level, or is it effects ?
+Before continuing the following enchantments do not use the ".json" system, so you need knowledge of commands to modify them.
+- Mining+
+- VeinMiner
+- Timber
+- Accuracy Shot
+- Anti Venom
+- Fear
 
 ## How to do ?
 It's easy, 

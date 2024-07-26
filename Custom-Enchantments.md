@@ -1,60 +1,135 @@
 # Custom Enchantments :
-Here, you will find all the custom enchantments that are available in the mod/datapack. 
-Note for Fire Aspect, he is incompatible with Poison Aspect.
+## Legend
+- **Enchantment**: The name of the enchantment.
+- **Items**: The type of item the enchantment can be applied to (e.g., armor, sword, etc.).
+- **Description**: Description of what the enchantment does.
+- **Random Loot**: If checked, the enchantment can be found in random loot (structure chests, on monsters, and various places in the game).
+- **Tradeable**: If checked, the enchantment can be traded with other players.
+- **In Enchanting Table**: If checked, the enchantment can be obtained via the enchanting table.
+- **Found in Yggdrasil**: If checked, the enchantment is available in Yggdrasil.
+- **Max Level**: The maximum level to which the enchantment can be upgraded.
 
-| Enchantment                | Max Level | Items                                    | Description                                                        | Min Cost Base            | Incompatibilities                          |
-|----------------------------|-----------|------------------------------------------|--------------------------------------------------------------------|--------------------------|--------------------------------------------|
-| Armored                    | 4         | minecraft:elytra                         | For elytra, reduce the damage taken.                               | End City chests          | None                                       |
-| Auto Feed                  | Unique    | #minecraft:enchantable/head_armor        | Automatically feeds you every minute.                              | Trading                  | None                                       |
-| Bright Vision              | Unique    | #minecraft:enchantable/head_armor        | Gives night vision to the player.                                  | 12                       | None                                       |
-| Voidless                   | Unique    | #minecraft:enchantable/head_armor        | If you fall into the void, you briefly gain a levitation effect.   | Villager Trades          | None                                       |
-| Anti Venom                 | Unique    | #minecraft:enchantable/chest_armor       | Provides protection against negative effects.                      | Double trading villager  | None                                       |
-| Builder Arm                | 5         | #minecraft:enchantable/chest_armor       | Allows you to place and break blocks from a longer distance.       | Double trading villager  | None                                       |
-| Life+                      | 5         | #minecraft:enchantable/chest_armor       | Gives the player extra hearts.                                     | 9                        | None                                       |
-| Fast Swim                  | Unique    | #minecraft:enchantable/leg_armor         | Grants the player a dolphin Grace effect.                          | Deep Ocean Monument      | None                                       |
-| Fear                       | Unique    | #minecraft:enchantable/leg_armor         | Prevents Creeper and TNT explosions when applied.                  | 15                       | None                                       |
-| Leaping                    | 2         | #minecraft:enchantable/leg_armor         | Boosts the player.                                                 | 15                       | None                                       |
-| Agility                    | 5         | #minecraft:enchantable/foot_armor        | Increases player speed.                                            | 1                        | None                                       |
-| Lava Walker                | 4         | #minecraft:enchantable/foot_armor        | Allows the player to walk on lava.                                 | Nether Chest Loot        | Step Assist, Sky Walk                      |
-| Sky Walk                   | Unique    | #minecraft:enchantable/foot_armor        | Allows you to fly if there is a 4 blocks gap below your feet.      | 25                       | Lava Walker, Step Assist                   |
-| Step Assist                | 3         | #minecraft:enchantable/foot_armor        | Allows you to walk up blocks more easily.                          | Ancient City Chest       | Lava Walker, Sky Walk                      |
-| Accuracy Shot              | Unique    | #enchantplus:enchantable/bows            | Arrows fly straight.                                               | 20                       | None                                       |
-| Explosive Arrows           | 3         | #enchantplus:enchantable/bows            | Explodes when the arrow hits a block, and destroys blocks.         | Random Loots, Mobs       | Breezing Arrow                             |
-| Breezing Arrow             | 3         | #enchantplus:enchantable/bows            | Create an wind explosive when arrow hit block or entity            | Villager Trades          | Explosive Arrow                            |
-| Reach                      | 3         | #minecraft:enchantable/sword             | Increases the range of your attack.                                | Villager Trades          | Attack Speed                               |
-| Xp Boost                   | 3         | #minecraft:enchantable/sword             | Gain additional experience from killing mobs.                      | 5                        | None                                       |
-| Pull                       | Unique    | #minecraft:enchantable/sword             | Get mob eggs when kill monster with 0.1%                           | Villager Trades          | Vein Miner                                 |
-| Attack Speed               | 3         | #minecraft:enchantable/sword             | Increases your attack speed.                                       | 8                        | Reach                                      |
-| Life Steal                 | 3         | #minecraft:enchantable/weapon            | Drains health from the target and transfers it to the player.      | 5                        | None                                       |
-| Poison Aspect              | 4         | #minecraft:enchantable/weapon            | Poisons the mob upon hitting it.                                   | 15                       | Fire Aspect                                |
-| Striker                    | 2         | minecraft:mace                           | Calls thunder on hit if stormy; immune to lightning damage.        | Trial chamber (Hard)     | None                                       |
-| Wind Propulsion            | 3         | minecraft:mace                           | Create an wind explosive when hit block                            | Villager Trades          | None                                       |
-| Magical Water              | Unique    | #minecraft:enchantable/trident           | Set block to waterlogged with the left click.                      | 15                       | None                                       |
-| Auto Smelt                 | Unique    | #minecraft:enchantable/mining_loot       | Automatically smelts items.                                        | 20                       | None                                       |
-| Mining+                    | Unique    | #minecraft:enchantable/mining_loot       | Lets you mine a 3x3 area.                                          | Villager Trades          | Vein Miner, Bedrock Breaker, Spawner Touch |
-| Vein Miner                 | Unique    | #minecraft:pickaxes                      | Breaks all surrounding minerals of the same type when one is mined.| Villager Trades          | Mining+, Bedrock Breaker, Spawner Touch    |
-| Bedrock Break              | Unique    | #minecraft:pickaxes                      | Break bedrock, Consumes 200 durability per block                   | Villager Trades          | Spawner Touch, Vein Miner, Mining+         |
-| Spawner Touch              | Unique    | #minecraft:pickaxes                      | Allows your pickaxe to retrieve spawners.                          | Villager Trades          | Bedrock Breaker, Vein Miner, Mining+       |
-| Timber                     | Unique    | #minecraft:axes                          | Cut down a tree with one strike.                                   | 15                       | None                                       |
-| Scyther                    | 3         | #minecraft:hoes                          | Allows transformation of dirt to farmland over x by z surface.     | 12                       | None                                       |
+## Content
+| Enchantment        | Items          | Description                                                                                          | Random Loot | Tradeable | In Enchanting Table | Found in Yggdrasil | Max Level |
+|--------------------|----------------|------------------------------------------------------------------------------------------------------|-------------|-----------|---------------------|--------------------|-----------|
+| **Fury**           | Armor           | Decreases armor in percent and grants armor penetration and increased damage percentage on your hits. | ✅           | ✅        | ✅                  | ✅                  | 4         |
+| **Life+**          | Armor           | Gives the player extra hearts.                                                                       | ✅           | ✅        | ✅                  | ✅                  | 5         |
+| **Venom Protection**| Armor          | Provides protection against negative effects.                                                        | ❌           | ❌        | ❌                  | ✅                  | 1         |
+| **Bright Vision**  | Helmet          | Gives night vision to the player.                                                                    | ✅           | ✅        | ✅                  | ❌                  | 1         |
+| **Auto-Feed**      | Helmet          | Automatically feeds you every minute.                                                                 | ✅           | ❌        | ❌                  | ✅                  | 1         |
+| **Voidless**       | Helmet          | If you fall into the void, you briefly gain a levitation effect.                                     | ❌           | ❌        | ❌                  | ✅                  | 1         |
+| **Builder Arms**   | Chestplate      | Allows you to place and break blocks from a longer distance.                                         | ✅           | ❌        | ❌                  | ✅                  | 5         |
+| **Fast Swim**      | Leggings        | Grants the player a dolphin Grace effect.                                                            | ❌           | ❌        | ❌                  | ✅                  | 1         |
+| **Leaping**        | Leggings        | Boosts the player.                                                                                   | ✅           | ✅        | ✅                  | ✅                  | 2         |
+| **Oversize**       | Leggings        | Increases entity size.                                                                              | ❌           | ❌        | ❌                  | ❌                  | 4         |
+| **Dwarfed**        | Leggings        | Decreases entity size.                                                                              | ✅           | ❌        | ✅                  | ❌                  | 4         |
+| **Step Assist**    | Boots           | Allows you to walk up blocks more easily.                                                             | ❌           | ❌        | ❌                  | ✅                  | 3         |
+| **SkyWalk**        | Boots           | Allows you to fly if there is a 4 blocks gap below your feet. To descend, just crouch.                | ✅           | ✅        | ✅                  | ✅                  | 1         |
+| **Lava Walker**    | Boots           | Allows the player to walk on lava.                                                                    | ❌           | ❌        | ❌                  | ✅                  | 3         |
+| **Agility**        | Boots           | Increases player speed.                                                                             | ✅           | ❌        | ❌                  | ✅                  | 5         |
+| **Armored**        | Elytra          | Reduces the damage taken while using elytra.                                                         | ❌           | ❌        | ❌                  | ✅                  | 4         |
+| **Timber**         | Axe             | Cuts down a tree with one strike.                                                                     | ✅           | ✅        | ✅          | ❌        | 1         |
+| **Scyther**        | Hoe             | Allows you to transform dirt into farmland in x by z surface depending on enchantment levels.         | ✅           | ❌        | ✅          | ❌        | 3         |
+| **Bedrock Breaker**| Pickaxe         | Allows you to break bedrock but consumes 200 durability per block.                                    | ❌           | ❌        | ❌                  | ❌                  | 1         |
+| **VeinMiner**      | Pickaxe         | If you break a mineral block, all surrounding minerals also break.                                    | ❌           | ✅        | ❌                  | ✅                  | 1         |
+| **Spawner Touch**  | Pickaxe         | Allows your pickaxe to retrieve spawners.                                                            | ❌           | ❌        | ❌                  | ✅                  | 1         |
+| **Auto-Smelt**     | Tools           | Automatically smelts items.                                                                          | ✅           | ✅        | ✅                  | ✅                  | 1         |
+| **MiningPlus**     | Tools           | Adds mining efficiency.                                                                             | ❌           | ✅        | ❌                  | ✅                  | 1         |
+| **Magical Water**  | Trident         | Adds a magical water effect to arrows.                                                                | ❌           | ❌        | ❌                  | ✅                  | 1         |
+| **Attack Speed**   | Sword           | Increases the speed of attacks.                                                                       | ❌           | ❌        | ✅                  | ✅                  | 5         |
+| **Reach**          | Sword           | Increases the range of your attack.                                                                   | ❌           | ✅        | ❌                  | ✅                  | 3         |
+| **XpBoost**        | Sword           | Gain additional experience from killing mobs.                                                        | ✅           | ❌        | ✅                  | ✅                  | 3         |
+| **Life Steal**     | Sword           | Drains health from the target and transfers it to the player.                                         | ✅           | ❌        | ✅                  | ✅                  | 3         |
+| **Poison Aspect**  | Sword           | Poisons the mob upon hitting it.                                                                     | ✅           | ❌        | ✅                  | ✅                  | 4         |
+| **Fear**           | Sword           | When you hit a creeper, increases the delay of their explosion by 12.5 seconds.                       | ✅           | ❌        | ✅                  | ❌                  | 1         |
+| **Pull**           | Sword           | Allows you to retrieve a mob egg with a small probability when you kill a monster.                    | ❌           | ❌        | ❌                  | ✅                  | 1         |
+| **Explosive Arrow**| Bow/Crossbow    | Creates an explosion on impact with a block; entities take damage.                                    | ✅           | ❌        | ❌                  | ✅                  | 3         |
+| **Accuracy Shot**  | Bow/Crossbow    | Arrows fly straight.                                                                                | ✅           | ✅        | ✅                  | ✅                  | 3         |
+| **Breezing Arrow** | Bow/Crossbow    | Causes a repulsion effect that sends the target into the air. If arrows miss, it creates a repulsion effect on the ground. | ❌           | ❌        | ❌                  | ✅                  | 3         |
+| **Echo Shot**      | Bow/Crossbow    | Creates an echo effect with arrows.                                                                   | ❌           | ❌        | ✅        | ✅          | 3         |
+| **Storm Arrow**    | Bow/Crossbow    | Creates a storm effect with arrows.                                                                   | ❌           | ❌        | ❌                  | ❌                  | 2         |
+| **Wind Propulsion**| Mace            | Causes an explosion that sends you into the air when striking the ground, designed for use with "Wind Burst". | ❌           | ❌        | ❌                  | ❌                  | 3         |
+| **Striker**        | Mace            | Has a small chance to call thunder; if the weather is stormy, the thunder strikes the mob at each hit and works on lightning rods. Also, you are immune to thunder damage. | ❌           | ❌        | ❌                  | ❌                  | 2         |
 
-# Items tags :
-The following tags are used to group items for enchanting. The tags are used in the enchantment table to filter the items that can be enchanted with the enchantment. The tags are used in the `items` field of the enchantment json file.
 
-| Tags names               | Items                                                                 |
-|--------------------------|-----------------------------------------------------------------------|
-| #minecraft:enchantable/head_armor | Every Helmet |
-| #minecraft:enchantable/chest_armor | Every Chestplate |
-| #minecraft:enchantable/leg_armor | Every Leggings |
-| #minecraft:enchantable/foot_armor | Every Netherite Boots |
-| #minecraft:pickaxes      | Every Pickaxe |
-| #minecraft:hoes          | Every Hoe |
-| #minecraft:axes          | Every Axe |
-| #minecraft:shovels       | Every Shovel |
-| #minecraft:enchantable/sword | Every Sword |
-| #minecraft:enchantable/mining_loot | Every Pickaxes, Axe, Shovels and Hoes |
-| #minecraft:enchantable/weapon | Every Swords, Axes and Maces |
-| minecraft:elytra         | Elytra |
-| #enchantplus:enchantable/bows | Bow, Crossbow |
-| #minecraft:enchantable/trident | Trident |
-| minecraft:mace           | Mace |
+# Set Exclusives and Incompatibilities
+Some enchantments cannot be combined on the same item due to their specific effects or compatibility restrictions.
+These enchantments are incompatible with each other. You must choose one of these enchantments, they cannot be applied simultaneously. 
+
+## Main Armor Effects
+These enchantments offer significant benefits to your armor, but they are mutually exclusive. You must choose one of these effects for your armor.
+
+- **Life+**: Provides additional hearts, increasing your overall health.
+- **Fury**: Increases damage dealt, enhancing your offensive capabilities.
+- **Protection**: Offers enhanced protection against various forms of damage, improving your defensive capabilities.
+
+
+## Secondary Armor Effect
+These enchantments provide protection against different types of damage.
+You must choose one type of protection to enhance your armor.
+
+- **Venom Protection**: safeguards against poison and other negative effects. 
+- **Blast Protection**: Reduces damage from explosions.
+- **Projectile Protection**: mitigates damage from arrows and other projectiles.
+- **Fire Protection**: reduces damage from fire and lava.
+
+
+## Bow Effects
+These enchantments provide unique effects for bows. You must select the enchantment that best fits your combat strategy, as they cannot be combined on the same bow.
+
+- **Breezing Arrow**: Causes a repulsion effect, sending the hit target into the air. If arrows miss, it creates a repulsion effect on the ground.
+- **Explosive Arrow**: Creates an explosion upon hitting a block, dealing damage to entities in the vicinity.
+- **Storm Arrow**: Summons a storm upon impact, dealing damage and creating a stormy effect in the area.
+- **Echo Shot**: Creates a sonic boom upon impact, dealing additional damage and potentially disorienting the target.
+- **Quick Charge**: Reduces the time required to charge crossbows, allowing for faster shooting.
+
+
+## Mining Effects
+These enchantments enhance your mining capabilities, offering various benefits. You must select the enchantment that best suits your mining needs, as they cannot be combined on the same tool.
+
+- **Vein Miner**: Allows you to break all surrounding mineral blocks at once when mining a single block.
+- **MiningPlus**: Improves the efficiency of mining operations, increasing the speed and effectiveness of mining tools.
+- **Spawner Touch**: Enables your pickaxe to retrieve spawners when mining them.
+- **Experimental Bedrock Breaker**: Allows you to break bedrock blocks, though it consumes a significant amount of durability with each block broken.
+
+
+## Size Effects
+These enchantments modify the size of entities, including the player, and affect how you interact with your environment. Choose the enchantment that best suits your needs, as they are mutually exclusive.
+
+- **Oversize**: Increases the size of entities, making them larger and potentially more imposing in the game world.
+- **Dwarfed**: Decreases the size of entities, making them smaller and potentially more agile or less noticeable.
+
+
+## Sword Attributes
+These enchantments enhance the fundamental attributes of your sword, affecting its performance in combat. Choose the appropriate attribute to suit your fighting style.
+
+- **Attack Speed**: Increases the speed at which you can attack with your sword, allowing for quicker strikes.
+- **Reach**: Extends the range of your attacks, letting you hit enemies from a greater distance.
+
+## Sword Effects
+These enchantments add special effects to your sword, influencing its impact and functionality during combat. You must select one effect for your sword, as they are mutually exclusive.
+
+- **Pull**: Allows you to retrieve a mob egg with a small probability when you kill a monster.
+- **Life Steal**: Drains health from the target and transfers it to you, healing you with each successful hit.
+- **Fear**: Increases the delay of a creeper’s explosion by 12.5 seconds when you hit it.
+
+## Sword Aspects
+These enchantments add special effects to your sword, impacting the damage and status effects applied to your enemies. You must choose one aspect for your sword, as they are mutually exclusive.
+
+- **Fire Aspect**: Sets your target on fire when you hit them, causing additional burn damage over time.
+- **Poison Aspect**: Poisons the target upon hitting them, dealing damage over time and weakening them.
+
+## Experience Management for Swords
+These enchantments help you manage and enhance experience gain and repair for your sword. Choose the one that best fits your needs.
+
+- **XP Boost**: Grants additional experience from killing mobs, enhancing your ability to gather experience.
+- **Mending**: Uses collected experience to repair your sword, making it last longer.
+
+## Boots Effects
+These enchantments provide various benefits for boots, enhancing your mobility and interaction with the environment. Choose the enchantment that best suits your needs, as they are mutually exclusive.
+
+- **Lava Walker**: Allows you to walk on lava without taking damage, making it easier to traverse lava-filled areas.
+- **Step Assist**: Enables you to walk up blocks more easily, reducing the effort needed to navigate uneven terrain.
+- **Sky Walk**: Allows you to fly if there is a 4-block gap below your feet. To descend, simply crouch.
+- **Frost Walker**: Freezes water into ice blocks as you walk over it, allowing you to traverse bodies of water more easily.
+- **Depth Strider**: Increases your swimming speed and reduces water drag, making it easier to move quickly underwater.

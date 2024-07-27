@@ -4,7 +4,7 @@
 - **Items**: The type of item the enchantment can be applied to (e.g., armor, sword, etc.).
 - **Description**: Description of what the enchantment does.
 - **Random Loot**: If checked, the enchantment can be found in random loot (structure chests, on monsters, and various places in the game).
-- **Tradeable**: If checked, the enchantment can be traded with other players.
+- **Tradeable**: If checked, the enchantment can be obtained with villager
 - **In Enchanting Table**: If checked, the enchantment can be obtained via the enchanting table.
 - **Found in Yggdrasil**: If checked, the enchantment is available in Yggdrasil.
 - **Max Level**: The maximum level to which the enchantment can be upgraded.

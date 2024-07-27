@@ -56,7 +56,7 @@
 Some enchantments cannot be combined on the same item due to their specific effects or compatibility restrictions.
 These enchantments are incompatible with each other. You must choose one of these enchantments, they cannot be applied simultaneously. 
 
-## Main Armor Effects
+## Main Armor
 These enchantments offer significant benefits to your armor, but they are mutually exclusive. You must choose one of these effects for your armor.
 
 - **Life+**: Provides additional hearts, increasing your overall health.
@@ -64,9 +64,12 @@ These enchantments offer significant benefits to your armor, but they are mutual
 - **Protection**: Offers enhanced protection against various forms of damage, improving your defensive capabilities.
 
 
-## Secondary Armor Effect
-These enchantments provide protection against different types of damage.
+## Protection Armor
+I'll add more clarification. You have to choose between Fury, Life+ and Protection.
+- Life+ and Fury Can be combined with one of the following enchantments: Venom Protection, Blast Protection, Projectile Protection, or Fire Protection, respectively.
+- Protection cannot be combined with secondary Protection enchantments.
 
+Protection cannot be combined with secondary Protection enchantments.
 You must choose one type of protection to enhance your armor.
 - **Protection**: Offers enhanced protection against various forms of damage, improving your defensive capabilities.
 - **Venom Protection**: safeguards against poison and other negative effects. 

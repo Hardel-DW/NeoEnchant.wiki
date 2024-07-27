@@ -66,8 +66,9 @@ These enchantments offer significant benefits to your armor, but they are mutual
 
 ## Secondary Armor Effect
 These enchantments provide protection against different types of damage.
-You must choose one type of protection to enhance your armor.
 
+You must choose one type of protection to enhance your armor.
+- **Protection**: Offers enhanced protection against various forms of damage, improving your defensive capabilities.
 - **Venom Protection**: safeguards against poison and other negative effects. 
 - **Blast Protection**: Reduces damage from explosions.
 - **Projectile Protection**: mitigates damage from arrows and other projectiles.

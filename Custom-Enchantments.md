@@ -65,18 +65,12 @@ These enchantments offer significant benefits to your armor, but they are mutual
 
 
 ## Protection Armor
-I'll add more clarification. You have to choose between Fury, Life+ and Protection.
-- Life+ and Fury Can be combined with one of the following enchantments: Venom Protection, Blast Protection, Projectile Protection, or Fire Protection, respectively.
 - Protection cannot be combined with secondary Protection enchantments.
-
-Protection cannot be combined with secondary Protection enchantments.
-You must choose one type of protection to enhance your armor.
-- **Protection**: Offers enhanced protection against various forms of damage, improving your defensive capabilities.
-- **Venom Protection**: safeguards against poison and other negative effects. 
-- **Blast Protection**: Reduces damage from explosions.
-- **Projectile Protection**: mitigates damage from arrows and other projectiles.
-- **Fire Protection**: reduces damage from fire and lava.
-
+- **Life+** and **Fury** Can be combined with one of the following enchantments: 
+  - **Venom Protection**: safeguards against poison and other negative effects. 
+  - **Blast Protection**: Reduces damage from explosions.
+  - **Projectile Protection**: mitigates damage from arrows and other projectiles.
+  - **Fire Protection**: reduces damage from fire and lava.
 
 ## Bow Effects
 These enchantments provide unique effects for bows. You must select the enchantment that best fits your combat strategy, as they cannot be combined on the same bow.
